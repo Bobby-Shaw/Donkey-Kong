@@ -397,7 +397,7 @@ class hammer_class(pygame.sprite.Sprite):
         super().__init__()
 
         # setting attributes for this class
-        self.image = pygame.image.load("Images/hammer.png")
+        self.image = pygame.image.load("images/hammer.png")
         self.rect = self.image.get_rect()
         self.rect.x = x
         self.rect.y = y
@@ -734,7 +734,7 @@ WIDTH, HEIGHT = 1200, 800
 screen = pygame.display.set_mode([WIDTH, HEIGHT])
 # Creating the caption for the game
 caption = pygame.display.set_caption("Donkey Kong")
-set_logo = pygame.display.set_icon(pygame.image.load("Images/DonkeyKongImage.png"))
+set_logo = pygame.display.set_icon(pygame.image.load("images/DonkeyKongImage.png"))
 
 #Setting colour CONSTANTS used mainly for text in the game
 BLUE = (0, 0, 255)
